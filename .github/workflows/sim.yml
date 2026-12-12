@@ -1,0 +1,18 @@
+# Runs the open-source checks on every push and pull request:
+# directed testbench (DEFAULT_WAIT 0, 1, 2), bug injection, Yosys synthesis.
+# The UVM testbench needs a commercial simulator and is run on EDA Playground.
+name: sim
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  directed-sim-and-synth:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Icarus Verilog and Yosys
+        run: sudo apt-get update && sudo apt-get install -y iverilog yosys
+      - name: Directed testbench, bug injection, synthesis
+        run: make
