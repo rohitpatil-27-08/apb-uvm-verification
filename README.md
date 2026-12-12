@@ -156,7 +156,11 @@ Makefile                      one-command runs
 ---
 
 ## What I learned
-> **To be written by Rohit** after the UVM runs.
+- **How a UVM testbench runs end to end.** Sequences create transfers, the driver puts them on the pins, the monitor rebuilds them from the bus, and the scoreboard and coverage check them. This was my first UVM run on a commercial simulator.
+- **Bug injection proves the testbench, not just the design.** A passing test only means something if planted bugs make it fail; all 6 did.
+- **100% functional coverage is not the same as good stimulus.** The first run hit every bin but had only 148 reads out of 3,515 transfers. The scoreboard's read/write counts exposed it, and `solve write before wdata` fixed it.
+- **Scoreboards and assertions see different things.** The scoreboard checks completed transfers, so a PSLVERR glitch on an idle bus was caught only by an SVA check that runs every cycle.
+- **Some bugs are rare and some cascade.** A wrong SCRATCH reset value showed up in just 1 transfer (only the reset-value read sequence caught it), while accepting unaligned addresses produced 184 errors from one root cause.
 
 ## Possible extensions
 - UVM register model (RAL) with `uvm_reg` and a frontdoor adapter
