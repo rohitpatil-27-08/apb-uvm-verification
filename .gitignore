@@ -1,0 +1,29 @@
+# Build and simulator output
+build/
+*.vcd
+*.fst
+*.vvp
+*.log
+*.jou
+*.pb
+*.wdb
+obj_dir/
+xsim.dir/
+work/
+csrc/
+simv
+simv.daidir/
+simv.vdb/
+ucli.key
+vc_hdrs.h
+urgReport/
+xcelium.d/
+xrun.history
+cov_work/
+INCA_libs/
+# Python
+__pycache__/
+# OS / editor
+.DS_Store
+*.swp
+.vscode/
