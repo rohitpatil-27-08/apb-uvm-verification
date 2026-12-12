@@ -1,0 +1,30 @@
+[T1] reset values
+[T2] write/read RW registers
+[T3] read-only registers
+[T4] invalid addresses
+[T5] wait states
+[T6] back-to-back
+[T7] random
+[T8] reset after activity
+DEFAULT_WAIT=0  transfers=2242  errors=0
+TEST PASSED
+[T1] reset values
+[T2] write/read RW registers
+[T3] read-only registers
+[T4] invalid addresses
+[T5] wait states
+[T6] back-to-back
+[T7] random
+[T8] reset after activity
+DEFAULT_WAIT=1  transfers=2242  errors=0
+TEST PASSED
+[T1] reset values
+[T2] write/read RW registers
+[T3] read-only registers
+[T4] invalid addresses
+[T5] wait states
+[T6] back-to-back
+[T7] random
+[T8] reset after activity
+DEFAULT_WAIT=2  transfers=2242  errors=0
+TEST PASSED

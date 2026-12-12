@@ -1,0 +1,7 @@
+Bug-injection runs with the directed testbench (DEFAULT_WAIT=0)
+BUG_RO_NO_ERR      DEFAULT_WAIT=0  transfers=2242  errors=255
+BUG_DATA3_ALIAS    DEFAULT_WAIT=0  transfers=2242  errors=227
+BUG_EXTRA_WAIT     DEFAULT_WAIT=0  transfers=2242  errors=2242
+BUG_SCRATCH_RESET  DEFAULT_WAIT=0  transfers=2242  errors=2
+BUG_PSLVERR_IDLE   DEFAULT_WAIT=0  transfers=2242  errors=0
+BUG_UNALIGNED_OK   DEFAULT_WAIT=0  transfers=2242  errors=32
